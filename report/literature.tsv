@@ -1,0 +1,40 @@
+Key	PMID	DOI	Used_for	Verified
+Oeckinghaus2009	20066092	10.1101/cshperspect.a000034	NF-kB biology, IkB/IKK regulation	PubMed abstract read 2026-12-08
+Hayden2008	18267068	10.1016/j.cell.2008.01.020	NF-kB signalling review	PubMed record 2026-12-08
+Hayden2012	22302935	10.1101/gad.183434.111	NF-kB biology review	PubMed record 2026-12-08
+Gilmore2006	17072321	10.1038/sj.onc.1209954	five mammalian genes, classes	PubMed record 2026-12-08
+Ghosh1995	7530332	10.1038/373303a0	p50 structure; RHD two Ig-like subdomains; dimer interface	PubMed abstract read 2026-12-08
+Muller1995	7830764	10.1038/373311a0	p50 structure	PubMed record 2026-12-08
+Chen1998	9450761	10.1038/34956	p50/p65 heterodimer structure, kB consensus	PubMed abstract read 2026-12-08
+Graef2001	11344309	10.1073/pnas.101602398	RHD shared with NFAT/TonEBP; no Rel in C. elegans	PubMed abstract read 2026-12-08
+Hetru2009	20457557	10.1101/cshperspect.a000232	Drosophila Toll/Imd NF-kB	PubMed abstract read 2026-12-08
+Yuan2013	23817412	10.4049/jimmunol.1203527	amphioxus bbtRel and bbtp105	PubMed abstract read 2026-12-08
+Sullivan2007	17120026	10.1007/s00427-006-0111-6	Nematostella NF-kB lacks ANK; separate IkB genes	PubMed abstract read 2026-12-08
+Gauthier2008	18175145	10.1007/s00427-007-0197-5	sponge NF-kB with RHD+ANK; RHD metazoan origin	PubMed abstract read 2026-12-08
+Williams2020sponge	31751628	10.1016/j.dci.2019.103559	sponge NF-kB p100-like, function	PubMed abstract read 2026-12-08
+Williams2020review	32393609	10.1128/MCB.00104-20	basal NF-kB review	PubMed abstract read 2026-12-08
+Williams2021	34916615	10.1038/s42003-021-02924-2	Capsaspora and choanoflagellate NF-kB	PubMed abstract read 2026-12-08
+Glass2026	41802887	10.1093/molbev/msag059	holozoan NF-kB review, domain configurations	PubMed abstract read 2026-12-08
+Gilmore2012	22435545	10.1111/j.1600-065X.2012.01096.x	evolution of NF-kB review	PubMed abstract read 2026-12-08
+Friedman2002	11862396	10.1007/s00251-001-0399-3	Rel phylogeny; independent immune co-option	PubMed abstract read 2026-12-08
+Pujol2001	11516642	10.1016/s0960-9822(01)00241-x	C. elegans Toll pathway components	PubMed abstract read 2026-12-08
+Sebe-Pedros2011	21087945	10.1093/molbev/msq309	Capsaspora TF repertoire (optional) (not cited in current draft; add if used)	PubMed abstract read 2026-12-08
+Hibino2006	17027739	10.1016/j.ydbio.2006.08.065	sea urchin immune genes (optional) (not cited in current draft; add if used)	PubMed abstract read 2026-12-08
+Dehal2005	16128622	10.1371/journal.pbio.0030314	2R whole-genome duplication	PubMed record 2026-12-08
+Putnam2008	18563158	10.1038/nature06967	amphioxus genome, vertebrate duplications	PubMed record 2026-12-08
+Bergsten2005	34892859	10.1111/j.1096-0031.2005.00059.x	long-branch attraction	PubMed record 2026-12-08
+Altschul1997	9254694	10.1093/nar/25.17.3389	BLAST	PubMed record 2026-12-08
+Camacho2009	20003500	10.1186/1471-2105-10-421	BLAST+	PubMed record 2026-12-08
+MorenoHagelsieb2008	18042555	10.1093/bioinformatics/btm585	reciprocal best hits	PubMed record 2026-12-08
+Blum2025	39565202	10.1093/nar/gkae1082	InterPro	PubMed record 2026-12-08
+UniProt2025	39552041	10.1093/nar/gkae1010	UniProt	PubMed record 2026-12-08
+Katoh2013	23329690	10.1093/molbev/mst010	MAFFT	PubMed record 2026-12-08
+CapellaGutierrez2009	19505945	10.1093/bioinformatics/btp348	trimAl	PubMed record 2026-12-08
+Minh2020	32011700	10.1093/molbev/msaa015	IQ-TREE 2	PubMed record 2026-12-08
+Kalyaanamoorthy2017	28481363	10.1038/nmeth.4285	ModelFinder	PubMed record 2026-12-08
+Hoang2018	29077904	10.1093/molbev/msx281	UFBoot2	PubMed record 2026-12-08
+Guindon2010	20525638	10.1093/sysbio/syq010	SH-aLRT	PubMed record 2026-12-08
+Letunic2024	38613393	10.1093/nar/gkae268	iTOL v6 (not cited in current draft; add if used)	PubMed record 2026-12-08
+Ashkenazy2016	27166375	10.1093/nar/gkw408	ConSurf (not cited in current draft; add if used)	PubMed record 2026-12-08
+Yariv2023	36718848	10.1002/pro.4582	ConSurf 2023 (not cited in current draft; add if used)	PubMed record 2026-12-08
+Cock2009	19304878	10.1093/bioinformatics/btp163	Biopython	PubMed record 2026-12-08

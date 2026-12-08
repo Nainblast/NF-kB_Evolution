@@ -1,0 +1,7 @@
+Species	Query (UniProtKB, 2026-12-08)	Entries_found	NF-kB/Rel genes	Other RHD proteins (excluded)	Notes
+Caenorhabditis elegans	(xref:pfam-PF00554 OR xref:pfam-PF16179 OR xref:prosite-PS50254 OR xref:interpro-IPR037059 OR xref:interpro-IPR032397 OR xref:interpro-IPR011539) AND organism_id:6239	0	none detected	none	No protein with any Rel-homology signature (DNA-binding or dimerisation) in UniProtKB; not even an NFAT
+Branchiostoma floridae	same signatures, organism_id:7739	6	LOC118411445 (NFKB1-like, XP_035669622.1); LOC118423605 (RELA-like, 3 isoforms; longest XP_035687727.1)	2 NFAT5-like entries	All NF-kB/Rel entries accounted for in the dataset
+Strongylocentrotus purpuratus	same, organism_id:7668	10	NFkB (NP_999819.1 + isoforms); p65 homolog (XP_030854802.1 + 2 isoforms)	2 NFAT5-like; XP_030838637.1 = 246 aa partial low-quality model	Partial model excluded as a fragment
+Nematostella vectensis	same, organism_id:45351	5	NF-kB (A7STR4/A7UNT2/E5G601 = RefSeq XP_048580669.1)	A7S787 (925 aa) = NFAT family (PANTHER PTHR12533); A7T9M3 = 75 aa fragment	One NF-kB gene
+Amphimedon queenslandica	same, organism_id:400682	3	NF-kB (A9Y5G7 = NP_001266238.1; A0AAN0I883 duplicate record)	A0A1X7V2G8 (575 aa) = NFAT family (PANTHER PTHR12533)	One NF-kB gene
+Drosophila melanogaster	same, organism_id:7227	20	Relish, Dorsal, Dif (+ isoform entries)	NFAT (CG11172) isoforms	Matches the expected 3 genes

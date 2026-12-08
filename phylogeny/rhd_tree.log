@@ -1,0 +1,30 @@
+ModelFinder: {'best_model_BIC': 'Q.INSECT+G4', 'best_model_AIC': 'Q.INSECT+I+G4', 'best_model_AICc': 'Q.INSECT+I+G4'}
+{
+ "piqtree_version": "0.8.4",
+ "model_used": "Q.insect+G4",
+ "best_candidate_lnL": -8037.97014962,
+ "raw_keys": [
+  "CandidateSet",
+  "ModelProtein",
+  "PhyloTree",
+  "RateGamma",
+  "StopRule",
+  "UFBoot",
+  "UFBootSplit0",
+  "UFBootSplit1",
+  "boot_consense_logl",
+  "contree",
+  "contree_rfdist",
+  "finished",
+  "finishedCandidateSet",
+  "finishedModelFinal",
+  "finishedModelInit",
+  "initTree",
+  "iqtree"
+ ],
+ "seed": 1,
+ "alignment": "alignment/rhd_trimmed.fasta",
+ "n_seqs": 38,
+ "n_sites": 231,
+ "support": "node labels = SH-aLRT/UFBoot (1000 replicates each)"
+}

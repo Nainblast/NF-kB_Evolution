@@ -1,0 +1,40 @@
+Label,Species,Lineage,Gene,Accession,Source_db,Isoform,Length_aa,How_found,Download_date,Notes
+Hsap_NFKB1,Homo sapiens,mammal,NFKB1 (p105/p50),P19838.2,UniProt Swiss-Prot,canonical,968,Accession from guide; record checked,2026-12-08,Class I; reviewed
+Hsap_NFKB2,Homo sapiens,mammal,NFKB2 (p100/p52),Q00653.4,UniProt Swiss-Prot,canonical,900,Accession from guide; record checked,2026-12-08,Class I; reviewed
+Hsap_RELA,Homo sapiens,mammal,RELA (p65),Q04206.2,UniProt Swiss-Prot,canonical,551,Accession from guide; record checked,2026-12-08,Class II; reviewed
+Hsap_RELB,Homo sapiens,mammal,RELB,Q01201.2,UniProt Swiss-Prot,canonical,579,Accession from guide; record checked,2026-12-08,Class II; reviewed
+Hsap_REL,Homo sapiens,mammal,REL (c-Rel),Q04864.1,UniProt Swiss-Prot,canonical,619,Accession from guide; record checked,2026-12-08,Class II; reviewed
+Mmus_NFKB1,Mus musculus,mammal,Nfkb1,P25799.2,UniProt Swiss-Prot,canonical,971,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Mmus_NFKB2,Mus musculus,mammal,Nfkb2,Q9WTK5.1,UniProt Swiss-Prot,canonical,899,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Mmus_RELA,Mus musculus,mammal,Rela,Q04207.1,UniProt Swiss-Prot,canonical,549,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Mmus_RELB,Mus musculus,mammal,Relb,Q04863.2,UniProt Swiss-Prot,canonical,558,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Mmus_REL,Mus musculus,mammal,Rel,P15307.2,UniProt Swiss-Prot,canonical,587,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Ggal_NFKB1,Gallus gallus,bird,NFKB1,Q04861.2,UniProt Swiss-Prot,canonical,983,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Ggal_NFKB2,Gallus gallus,bird,NFKB2,P98150.1,UniProt Swiss-Prot,canonical,906,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Ggal_RELA,Gallus gallus,bird,RELA,P98152.1,UniProt Swiss-Prot,canonical,558,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Ggal_RELB,Gallus gallus,bird,RELB,P51509.2,UniProt Swiss-Prot,canonical,549,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Ggal_REL,Gallus gallus,bird,REL,P16236.2,UniProt Swiss-Prot,canonical,598,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed
+Xtro_NFKB1,Xenopus tropicalis,amphibian,nfkb1,XP_002934805.3,NCBI RefSeq (predicted),longest,955,UniProt search then NCBI Protein (gene name + organism),2026-12-08,Predicted (XP_); no Swiss-Prot or NP_ record; longest of 3 isoforms (955/904/800)
+Xtro_NFKB2,Xenopus tropicalis,amphibian,nfkb2,NP_001005032.1,NCBI RefSeq,longest,946,UniProt search then NCBI Protein (gene name + organism),2026-12-08,No Swiss-Prot entry
+Xtro_RELA,Xenopus tropicalis,amphibian,rela,NP_001001211.1,NCBI RefSeq,curated NP_ (see note),533,UniProt search then NCBI Protein (gene name + organism),2026-12-08,No Swiss-Prot entry; predicted XP_012816239.2 is 1 aa longer (534) but curated NP_ chosen over predicted XP_
+Xtro_RELB,Xenopus tropicalis,amphibian,relb,XP_002932654.2,NCBI RefSeq (predicted),longest,501,UniProt search then NCBI Protein (gene name + organism),2026-12-08,Predicted (XP_); no NP_ record; longest of 3 isoforms (501/488/478)
+Xtro_REL,Xenopus tropicalis,amphibian,rel,NP_001096177.1,NCBI RefSeq,longest,567,UniProt search then NCBI Protein (gene name + organism),2026-12-08,No Swiss-Prot entry
+Drer_NFKB1,Danio rerio,teleost fish,nfkb1,XP_087138139.1,NCBI RefSeq (predicted),longest,923,UniProt search then NCBI Protein (gene name + organism),2026-12-08,Predicted (XP_); no NP_ record; longest of 4 isoforms; identical sequence to older XP_073778434.1
+Drer_NFKB2,Danio rerio,teleost fish,nfkb2,NP_001001840.2,NCBI RefSeq,longest,902,UniProt search then NCBI Protein (gene name + organism),2026-12-08,Second nfkb2 Gene ID (100329567) is a retired record merged into 415100; not a duplicate
+Drer_RELA,Danio rerio,teleost fish,rela,NP_001001839.3,NCBI RefSeq,longest,588,UniProt search then NCBI Protein (gene name + organism),2026-12-08,NCBI Gene names it 'rela' (a); no rela paralog found in Gene
+Drer_RELB,Danio rerio,teleost fish,relb,XP_087140013.1,NCBI RefSeq (predicted),longest,590,UniProt search then NCBI Protein (gene name + organism),2026-12-08,Predicted (XP_); newest annotation; older XP_021322023.1 (590 aa) differs in sequence
+Drer_REL,Danio rerio,teleost fish,rel,NP_001001841.2,NCBI RefSeq,longest,596,UniProt search then NCBI Protein (gene name + organism),2026-12-08,No extra teleost copies found for any of the 5 genes in NCBI Gene
+Bflo_NFkB,Branchiostoma floridae,invertebrate chordate,NF-kappa-B p105 subunit-like (LOC118411445),XP_035669622.1,NCBI RefSeq (predicted),longest,1016,UniProt RHD search (IPR011539); BLASTP check pending,2026-12-08,Predicted; class I-like (p105-like); only NFKB1-like model found
+Bflo_Rel,Branchiostoma floridae,invertebrate chordate,transcription factor p65-like (LOC118423605),XP_035687727.1,NCBI RefSeq (predicted),longest,768,UniProt RHD search (IPR011539); BLASTP check pending,2026-12-08,Predicted; class II-like; longest of 3 isoforms (768/766/752)
+Spur_NFkB,Strongylocentrotus purpuratus,echinoderm,NFkB,NP_999819.1,NCBI RefSeq,curated NP_ (see note),1125,UniProt RHD search (IPR011539); BLASTP check pending,2026-12-08,Class I-like; predicted XP_030834883.1 is 5 aa longer (1130) but curated NP_ chosen
+Spur_Rel,Strongylocentrotus purpuratus,echinoderm,putative transcription factor p65 homolog,XP_030854802.1,NCBI RefSeq (predicted),longest,630,UniProt RHD search (IPR011539); BLASTP check pending,2026-12-08,Predicted; class II-like; longest of 3 isoforms (630/614/604); 246 aa XP_030838637.1 is a partial low-quality model and was excluded
+Dmel_Relish,Drosophila melanogaster,insect,Rel (Relish),Q94527.1,UniProt Swiss-Prot,canonical,971,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed; class I-like
+Dmel_Dorsal,Drosophila melanogaster,insect,dl (Dorsal),P15330.2,UniProt Swiss-Prot,canonical,999,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed; class II-like
+Dmel_Dif,Drosophila melanogaster,insect,Dif,P98149.2,UniProt Swiss-Prot,canonical,667,UniProt search (RHD InterPro IPR011539 + organism),2026-12-08,Reviewed; class II-like
+Cele_NFkB,Caenorhabditis elegans,nematode,not detected,,,,,UniProt RHD search (IPR011539) returned 0 proteins; BLASTP check pending,2026-12-08,Not detected (absence is a search result not proof)
+Nvec_NFkB,Nematostella vectensis,cnidarian,NF-kappa-B p105 subunit (named),XP_048580669.1,NCBI RefSeq (predicted),longest,440,UniProt RHD search (IPR011539) then NCBI Protein; BLASTP check pending,2026-12-08,Predicted; short (RHD + short tail; no ankyrin repeats expected); XP_048580668.1 identical; also matches UniProt A7STR4 / A7UNT2 / E5G601 (Ser/Cys variants)
+Aque_NFkB,Amphimedon queenslandica,sponge,nuclear factor kappa B,NP_001266238.1,NCBI RefSeq,longest,1095,UniProt RHD search (IPR011539); BLASTP check pending,2026-12-08,Class I-like (long C-terminus; ankyrin repeats to confirm in Step 4)
+Out_NFATC1,Homo sapiens,outgroup (NFAT),NFATC1,O95644.3,UniProt Swiss-Prot,canonical,943,UniProt accession lookup,2026-12-08,Outgroup; use RHD region only
+Out_NFATC2,Homo sapiens,outgroup (NFAT),NFATC2,Q13469.2,UniProt Swiss-Prot,canonical,925,UniProt accession lookup,2026-12-08,Outgroup; use RHD region only
+Out_NFATC3,Homo sapiens,outgroup (NFAT),NFATC3,Q12968.1,UniProt Swiss-Prot,canonical,1075,UniProt accession lookup,2026-12-08,Outgroup; use RHD region only
+Out_NFATC4,Homo sapiens,outgroup (NFAT),NFATC4,Q14934.2,UniProt Swiss-Prot,canonical,902,UniProt accession lookup,2026-12-08,Outgroup; use RHD region only

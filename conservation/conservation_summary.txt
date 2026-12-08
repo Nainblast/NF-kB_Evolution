@@ -1,0 +1,9 @@
+DNA-contacting: n=33, mean fraction identical=0.74, mean entropy=0.89 bits; other RHD residues: n=242, mean fraction identical=0.58, mean entropy=1.66; one-sided Mann-Whitney U p=0.00062
+Dimer interface: n=18, mean fraction identical=0.76, mean entropy=0.83 bits; other RHD residues: n=242, mean fraction identical=0.58, mean entropy=1.66; one-sided Mann-Whitney U p=0.0034
+Columns where >=90% of the 34 NF-kB/Rel sequences share one residue: 72 of 291
+Conserved window centred on RELA 37: RFRYKCEGR (mean frac identical 0.87; DNA contacts 7, dimer contacts 0)
+Conserved window centred on RELA 89: PHPHELVGK (mean frac identical 0.81; DNA contacts 0, dimer contacts 0)
+Conserved window centred on RELA 117: FQNLGIQCV (mean frac identical 0.77; DNA contacts 2, dimer contacts 0)
+Conserved window centred on RELA 157: DLNAVRLCF (mean frac identical 0.79; DNA contacts 1, dimer contacts 0)
+Conserved window centred on RELA 220: CDKVQKEDI (mean frac identical 0.92; DNA contacts 4, dimer contacts 3)
+Conserved window centred on RELA 247: DVHRQVAIV (mean frac identical 0.88; DNA contacts 2, dimer contacts 6)

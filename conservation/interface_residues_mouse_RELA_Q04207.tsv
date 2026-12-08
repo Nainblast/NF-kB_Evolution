@@ -1,0 +1,3 @@
+Residue_type	Partner	Source	Residues (UniProt Q04207 numbering, mouse RELA)
+DNA	DNA	PDBe-KB interface_residues API (graph-api/uniprot/interface_residues/Q04207), 2026-12-08	31,32,33,35,36,38,39,40,41,42,43,44,45,53,56,81,115,121,122,123,124,155,176,186,187,189,190,218,220,221,222,246,247
+Dimer	p50/p105 (P25799) and c-Rel (P15307)	same	197,198,199,200,201,211,213,215,216,217,218,243,245,246,248,249,251,253

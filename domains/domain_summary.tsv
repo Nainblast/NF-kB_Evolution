@@ -1,0 +1,39 @@
+Label	Length_aa	RHD_DNA_bind_PF00554	RHD_dimer_PF16179	RHD_start	RHD_end	ANK_SMART_count_E<1	ANK_PROSITE_PS50088_count	Death_domain	Other	Class_assignment
+Hsap_NFKB1	968	44-242	251-352	44	352	5	5	yes (Pfam 818-891; SMART 805-892)	-	class I
+Hsap_NFKB2	900	40-220	229-327	40	327	4	5	yes (Pfam 776-848; SMART 764-851)	-	class I
+Hsap_RELA	551	21-186	195-291	21	291	0	0	no	-	class II
+Hsap_RELB	579	127-295	304-400	127	400	0	0	no	RelB_leu_zip 18-102; RelB_transactiv 403-579	class II
+Hsap_REL	619	10-178	187-282	10	282	0	0	no	-	class II
+Mmus_NFKB1	971	42-240	249-350	42	350	4	5	yes (Pfam 814-887; SMART 801-888)	-	class I
+Mmus_NFKB2	899	40-220	229-327	40	327	3	5	yes (Pfam 776-848; SMART 764-851)	-	class I
+Mmus_RELA	549	21-186	195-291	21	291	0	0	no	-	class II
+Mmus_RELB	558	105-273	282-378	105	378	0	0	no	RelB_leu_zip 1-83; RelB_transactiv 381-558	class II
+Mmus_REL	587	10-178	187-282	10	282	0	0	no	-	class II
+Ggal_NFKB1	983	49-247	256-357	49	357	6	5	yes (Pfam 815-890; SMART 804-891)	-	class I
+Ggal_NFKB2	906	39-219	228-326	39	326	6	5	yes (Pfam 783-855; SMART 771-857)	-	class I
+Ggal_RELA	558	27-191	201-296	27	296	0	0	no	-	class II
+Ggal_RELB	549	141-308	317-413	141	413	0	0	no	RelB_transactiv 416-541	class II
+Ggal_REL	598	9-177	186-281	9	281	0	0	no	-	class II
+Xtro_NFKB1	955	43-238	247-348	43	348	4	3	yes (Pfam 797-871; SMART 786-873)	-	class I
+Xtro_NFKB2	946	45-226	235-334	45	334	5	5	yes (Pfam 830-901; SMART 818-905)	-	class I
+Xtro_RELA	533	25-191	200-295	25	295	0	0	no	-	class II
+Xtro_RELB	501	82-250	259-355	82	355	0	0	no	-	class II
+Xtro_REL	567	22-190	199-294	22	294	0	0	no	-	class II
+Drer_NFKB1	923	55-253	262-361	55	361	4	5	yes (Pfam 808-881 weak E=0.035; SMART 797-882)	-	class I
+Drer_NFKB2	902	55-237	246-344	55	344	5	3	yes (SMART 784-869 only)	-	class I
+Drer_RELA	588	20-185	194-290	20	290	0	0	no	-	class II
+Drer_RELB	590	136-305	314-410	136	410	0	0	no	-	class II
+Drer_REL	596	20-188	197-293	20	293	0	0	no	-	class II
+Bflo_NFkB	1016	54-254	263-368	54	368	3	4	yes (Pfam 867-937; SMART 853-940)	-	class I-like
+Bflo_Rel	768	194-363	372-472	194	472	0	0	no	long N-terminal extension (~190 aa) without annotated domains	class II-like
+Spur_NFkB	1125	62-250	259-361	62	361	3	5	yes (SMART 1000-1088 only)	-	class I-like
+Spur_Rel	630	73-243	250-351	73	351	0	0	no	-	class II-like
+Dmel_Relish	971	152-334	344-447	152	447	4	2	no	-	class I-like (ankyrin repeats, no death domain)
+Dmel_Dorsal	999	49-219	227-327	49	327	0	0	no	-	class II-like
+Dmel_Dif	667	80-250	256-358	80	358	0	0	no	-	class II-like
+Nvec_NFkB	440	50-266	276-380	50	380	0	0	no	-	unclear (class I-like by sequence name; RHD only, no ankyrin repeats or death domain)
+Aque_NFkB	1095	48-244	253-360	48	360	5	5	yes (Pfam 980-1053; SMART 967-1054)	-	class I-like
+Out_NFATC1	943	428-588	598-696	428	696	0	0	no	-	outgroup (NFAT)
+Out_NFATC2	925	410-570	580-678	410	678	0	0	no	-	outgroup (NFAT)
+Out_NFATC3	1075	433-591	602-699	433	699	0	0	no	-	outgroup (NFAT)
+Out_NFATC4	902	419-578	588-685	419	685	0	0	no	-	outgroup (NFAT)

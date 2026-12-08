@@ -1,0 +1,11 @@
+Search	Query	Organism_filter	Database	Program	Max_hits	Submitted	NCBI_RID	Status
+Bflo_RELA	Q04206 (human RELA)	Branchiostoma floridae[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZWS3DG016	queued at NCBI
+Bflo_NFKB1	P19838 (human NFKB1)	Branchiostoma floridae[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZWYRF4014	queued at NCBI
+Spur_RELA	Q04206 (human RELA)	Strongylocentrotus purpuratus[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZX2D65016	queued at NCBI
+Spur_NFKB1	P19838 (human NFKB1)	Strongylocentrotus purpuratus[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZX8Y82016	queued at NCBI
+Cele_RELA	Q04206 (human RELA)	Caenorhabditis elegans[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZXDKU5016	queued at NCBI
+Cele_NFKB1	P19838 (human NFKB1)	Caenorhabditis elegans[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZXJP7C016	queued at NCBI
+Nvec_RELA	Q04206 (human RELA)	Nematostella vectensis[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZXRDCT016	queued at NCBI
+Nvec_NFKB1	P19838 (human NFKB1)	Nematostella vectensis[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZXW1N7014	queued at NCBI
+Aque_RELA	Q04206 (human RELA)	Amphimedon queenslandica[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZY2JEK016	queued at NCBI
+Aque_NFKB1	P19838 (human NFKB1)	Amphimedon queenslandica[ORGN]	refseq_protein	blastp	20	2026-12-08	HFZY7U29016	queued at NCBI
